@@ -41,3 +41,7 @@ Faraway processes activity and camera status locally. It reads whether a camera 
 ## Contributing
 
 For development checks and bug reports, see [Contributing](CONTRIBUTING.md).
+
+## License
+
+Faraway is available under the [MIT License](LICENSE).
